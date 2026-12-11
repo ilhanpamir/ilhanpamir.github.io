@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>İlhan Pamir | Elektrik Mühendisi</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --accent: #0f4c81;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      position: sticky;
+      top: 0;
+    }
+    .nav {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .nav strong { font-size: 1.1rem; color: var(--accent); }
+    .nav a {
+      color: var(--text);
+      text-decoration: none;
+      margin-left: 1.25rem;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+    .nav a:hover { color: var(--accent); }
+    main { max-width: 860px; margin: 2.5rem auto; padding: 0 1.5rem; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.75rem;
+      margin-bottom: 1.5rem;
+    }
+    h1 { font-size: 1.75rem; margin-bottom: 0.35rem; }
+    .subtitle { color: var(--accent); font-weight: 600; margin-bottom: 1rem; }
+    h2 { font-size: 1.25rem; margin-bottom: 1rem; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+    .tag {
+      background: #eff6ff;
+      color: var(--accent);
+      padding: 0.35rem 0.75rem;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+    .post-card {
+      padding: 1rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .post-card:last-child { border-bottom: none; padding-bottom: 0; }
+    .post-date { font-size: 0.82rem; color: var(--muted); }
+    .post-title { font-size: 1.05rem; font-weight: 600; color: var(--text); margin: 0.2rem 0; }
+    .post-title a { color: inherit; text-decoration: none; }
+    .post-title a:hover { color: var(--accent); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 2rem 1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav">
+      <strong>İlhan Pamir</strong>
+      <nav>
+        <a href="#hakkimda">Hakkımda</a>
+        <a href="#yazilar">Teknik Yazılar</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hakkimda">
+      <h1>İlhan Pamir</h1>
+      <div class="subtitle">Elektrik Mühendisi | Elektrik Pano Tasarımı (EPLAN) | Güç Sistemleri &amp; Enerji Teknolojileri</div>
+      <p>
+        Kocaeli Üniversitesi Elektrik Mühendisliği bölümünden mezun oldum. İlgi alanlarım; güç sistemleri analizi,
+        enerji depolama sistemleri, elektrikli araç teknolojileri, yenilenebilir enerji sistemleri ve akıllı şebekelerdir.
+        Eğitimim boyunca teorik bilgilerimi teknik projeler ve uygulamalı mühendislik çalışmalarıyla desteklemeye özen gösterdim.
+      </p>
+      <p style="margin-top: 0.75rem;">
+        Kariyer hedefim; başta EPLAN tabanlı elektrik pano tasarımı olmak üzere güç sistemleri, enerji depolama ve
+        elektrikli araç teknolojileri alanlarında uzmanlaşarak mühendislik projelerinde aktif görev almaktır.
+      </p>
+      <div class="tags">
+        <span class="tag">EPLAN Electric P8</span>
+        <span class="tag">Elektrik Pano Tasarımı</span>
+        <span class="tag">Güç Sistemleri Analizi</span>
+        <span class="tag">Enerji Depolama</span>
+        <span class="tag">Elektrikli Araç Teknolojileri</span>
+        <span class="tag">Yenilenebilir Enerji</span>
+        <span class="tag">Akıllı Şebekeler</span>
+      </div>
+    </section>
+
+    <section id="yazilar">
+      <h2>Teknik Yazılar &amp; Notlar</h2>
+      <div class="post-card">
+        <div class="post-date">Yakında • EPLAN &amp; Pano Tasarımı</div>
+        <div class="post-title"><a href="#">İlk teknik yazı başlığı buraya gelecek</a></div>
+        <p style="color: var(--muted); font-size: 0.93rem;">
+          Burada elektrik pano tasarımı, güç sistemleri analizi, enerji depolama ve enerji teknolojileri üzerine teknik notlarımı paylaşacağım.
+        </p>
+      </div>
+    </section>
+
+    <section id="iletisim">
+      <h2>İletişim</h2>
+      <p>
+        LinkedIn: <a href="https://www.linkedin.com/in/ilhan-pamir-a7a333194/" target="_blank" style="color: var(--accent);">linkedin.com/in/ilhan-pamir</a><br />
+        YouTube: <a href="https://www.youtube.com/@Pamir317" target="_blank" style="color: var(--accent);">youtube.com/@Pamir317</a><br />
+        E-posta: <a href="mailto:ilhanpamir512@gmail.com" style="color: var(--accent);">ilhanpamir512@gmail.com</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 İlhan Pamir — Teknik Notlar ve Mühendislik Portföyü
+  </footer>
+
+</body>
+</html>
